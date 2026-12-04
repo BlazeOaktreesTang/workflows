@@ -72,6 +72,7 @@ namespace WpfDAQTest1.ViewModels
 
             //// 加载当前活跃报警数
             //ActiveAlarmCount = _alarmManager.GetActiveAlarms().Count;
+            Person.DeletOldLogs();
         }
         private void NavigateFun(string page)
         {

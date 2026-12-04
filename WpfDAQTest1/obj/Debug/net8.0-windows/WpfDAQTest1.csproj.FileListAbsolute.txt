@@ -153,3 +153,4 @@ E:\Blaze\fileTest\20260814\WpfDAQTest3\WpfDAQTest1\obj\Debug\net8.0-windows\ref\
 E:\Blaze\fileTest\20260814\WpfDAQTest3\WpfDAQTest1\bin\Debug\net8.0-windows\DirectShowLib.dll
 E:\Blaze\fileTest\20260814\WpfDAQTest3\WpfDAQTest1\bin\Debug\net8.0-windows\OpenCvSharp.dll
 E:\Blaze\fileTest\20260814\WpfDAQTest3\WpfDAQTest1\bin\Debug\net8.0-windows\OpenCvSharp.Extensions.dll
+E:\Blaze\fileTest\20260814\WpfDAQTest3\WpfDAQTest1\obj\Debug\net8.0-windows\WpfDAQTest1.sourcelink.json
