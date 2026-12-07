@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("WpfDAQTest1")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+08cf21dc452596b00a1ff35c36507e37678d68e6")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+13c967d2eca79e1e5894e4f04bfcd2de76238c7e")]
 [assembly: System.Reflection.AssemblyProductAttribute("WpfDAQTest1")]
 [assembly: System.Reflection.AssemblyTitleAttribute("WpfDAQTest1")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

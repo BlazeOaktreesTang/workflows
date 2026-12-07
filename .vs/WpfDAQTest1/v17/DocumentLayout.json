@@ -3,20 +3,24 @@
   "WorkspaceRootPath": "E:\\Blaze\\fileTest\\20260814\\WpfDAQTest3\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{3593F555-8D52-46ED-9D3E-079896A408E3}|WpfDAQTest1\\WpfDAQTest1.csproj|e:\\blaze\\filetest\\20260814\\wpfdaqtest3\\wpfdaqtest1\\views\\visioninspectionview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{3593F555-8D52-46ED-9D3E-079896A408E3}|WpfDAQTest1\\WpfDAQTest1.csproj|solutionrelative:wpfdaqtest1\\views\\visioninspectionview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{3593F555-8D52-46ED-9D3E-079896A408E3}|WpfDAQTest1\\WpfDAQTest1.csproj|e:\\blaze\\filetest\\20260814\\wpfdaqtest3\\wpfdaqtest1\\viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3593F555-8D52-46ED-9D3E-079896A408E3}|WpfDAQTest1\\WpfDAQTest1.csproj|solutionrelative:wpfdaqtest1\\viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3593F555-8D52-46ED-9D3E-079896A408E3}|WpfDAQTest1\\WpfDAQTest1.csproj|e:\\blaze\\filetest\\20260814\\wpfdaqtest3\\wpfdaqtest1\\viewmodels\\trendviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3593F555-8D52-46ED-9D3E-079896A408E3}|WpfDAQTest1\\WpfDAQTest1.csproj|solutionrelative:wpfdaqtest1\\viewmodels\\trendviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3593F555-8D52-46ED-9D3E-079896A408E3}|WpfDAQTest1\\WpfDAQTest1.csproj|e:\\blaze\\filetest\\20260814\\wpfdaqtest3\\wpfdaqtest1\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3593F555-8D52-46ED-9D3E-079896A408E3}|WpfDAQTest1\\WpfDAQTest1.csproj|solutionrelative:wpfdaqtest1\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3593F555-8D52-46ED-9D3E-079896A408E3}|WpfDAQTest1\\WpfDAQTest1.csproj|e:\\blaze\\filetest\\20260814\\wpfdaqtest3\\wpfdaqtest1\\viewmodels\\visioninspectionviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3593F555-8D52-46ED-9D3E-079896A408E3}|WpfDAQTest1\\WpfDAQTest1.csproj|solutionrelative:wpfdaqtest1\\viewmodels\\visioninspectionviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3593F555-8D52-46ED-9D3E-079896A408E3}|WpfDAQTest1\\WpfDAQTest1.csproj|e:\\blaze\\filetest\\20260814\\wpfdaqtest3\\wpfdaqtest1\\views\\visioninspectionview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3593F555-8D52-46ED-9D3E-079896A408E3}|WpfDAQTest1\\WpfDAQTest1.csproj|solutionrelative:wpfdaqtest1\\views\\visioninspectionview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3593F555-8D52-46ED-9D3E-079896A408E3}|WpfDAQTest1\\WpfDAQTest1.csproj|e:\\blaze\\filetest\\20260814\\wpfdaqtest3\\wpfdaqtest1\\viewmodels\\trendviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3593F555-8D52-46ED-9D3E-079896A408E3}|WpfDAQTest1\\WpfDAQTest1.csproj|solutionrelative:wpfdaqtest1\\viewmodels\\trendviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3593F555-8D52-46ED-9D3E-079896A408E3}|WpfDAQTest1\\WpfDAQTest1.csproj|e:\\blaze\\filetest\\20260814\\wpfdaqtest3\\wpfdaqtest1\\models\\visionoperatordefinition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -86,23 +90,35 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 16,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
+              "Title": "Person.cs",
+              "DocumentMoniker": "E:\\Blaze\\fileTest\\20260814\\WpfDAQTest3\\WpfDAQTest1\\Person.cs",
+              "RelativeDocumentMoniker": "WpfDAQTest1\\Person.cs",
+              "ToolTip": "E:\\Blaze\\fileTest\\20260814\\WpfDAQTest3\\WpfDAQTest1\\Person.cs",
+              "RelativeToolTip": "WpfDAQTest1\\Person.cs",
+              "ViewState": "AgIAANYAAAAAAAAAAAAcwNoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T07:16:10.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "VisionInspectionView.xaml",
               "DocumentMoniker": "E:\\Blaze\\fileTest\\20260814\\WpfDAQTest3\\WpfDAQTest1\\Views\\VisionInspectionView.xaml",
               "RelativeDocumentMoniker": "WpfDAQTest1\\Views\\VisionInspectionView.xaml",
               "ToolTip": "E:\\Blaze\\fileTest\\20260814\\WpfDAQTest3\\WpfDAQTest1\\Views\\VisionInspectionView.xaml",
               "RelativeToolTip": "WpfDAQTest1\\Views\\VisionInspectionView.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-04T01:59:34.974Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-04T01:59:34.974Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 10,
               "Title": "VisionImageProcessor.cs",
               "DocumentMoniker": "E:\\Blaze\\fileTest\\20260814\\WpfDAQTest3\\WpfDAQTest1\\Models\\VisionImageProcessor.cs",
               "RelativeDocumentMoniker": "WpfDAQTest1\\Models\\VisionImageProcessor.cs",
@@ -114,7 +130,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "VisionOperatorDefinition.cs",
               "DocumentMoniker": "E:\\Blaze\\fileTest\\20260814\\WpfDAQTest3\\WpfDAQTest1\\Models\\VisionOperatorDefinition.cs",
               "RelativeDocumentMoniker": "WpfDAQTest1\\Models\\VisionOperatorDefinition.cs",
@@ -126,7 +142,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "VisionInspectionTask.cs",
               "DocumentMoniker": "E:\\Blaze\\fileTest\\20260814\\WpfDAQTest3\\WpfDAQTest1\\Models\\VisionInspectionTask.cs",
               "RelativeDocumentMoniker": "WpfDAQTest1\\Models\\VisionInspectionTask.cs",
@@ -138,7 +154,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "IVisionInspectionAlgorithm.cs",
               "DocumentMoniker": "E:\\Blaze\\fileTest\\20260814\\WpfDAQTest3\\WpfDAQTest1\\Models\\IVisionInspectionAlgorithm.cs",
               "RelativeDocumentMoniker": "WpfDAQTest1\\Models\\IVisionInspectionAlgorithm.cs",
@@ -150,7 +166,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "CapPresenceTemplateAlgorithm.cs",
               "DocumentMoniker": "E:\\Blaze\\fileTest\\20260814\\WpfDAQTest3\\WpfDAQTest1\\Models\\CapPresenceTemplateAlgorithm.cs",
               "RelativeDocumentMoniker": "WpfDAQTest1\\Models\\CapPresenceTemplateAlgorithm.cs",
@@ -162,7 +178,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "VisionInspectionResult.cs",
               "DocumentMoniker": "E:\\Blaze\\fileTest\\20260814\\WpfDAQTest3\\WpfDAQTest1\\Models\\VisionInspectionResult.cs",
               "RelativeDocumentMoniker": "WpfDAQTest1\\Models\\VisionInspectionResult.cs",
@@ -174,19 +190,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
               "Title": "VisionInspectionViewModel.cs",
               "DocumentMoniker": "E:\\Blaze\\fileTest\\20260814\\WpfDAQTest3\\WpfDAQTest1\\ViewModels\\VisionInspectionViewModel.cs",
               "RelativeDocumentMoniker": "WpfDAQTest1\\ViewModels\\VisionInspectionViewModel.cs",
               "ToolTip": "E:\\Blaze\\fileTest\\20260814\\WpfDAQTest3\\WpfDAQTest1\\ViewModels\\VisionInspectionViewModel.cs",
               "RelativeToolTip": "WpfDAQTest1\\ViewModels\\VisionInspectionViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-29T03:24:03.466Z"
+              "WhenOpened": "2026-10-29T03:24:03.466Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 12,
               "Title": "TrendView.xaml",
               "DocumentMoniker": "E:\\Blaze\\fileTest\\20260814\\WpfDAQTest3\\WpfDAQTest1\\Views\\TrendView.xaml",
               "RelativeDocumentMoniker": "WpfDAQTest1\\Views\\TrendView.xaml",
@@ -197,7 +214,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 18,
               "Title": "AlarmDefinition.cs",
               "DocumentMoniker": "E:\\Blaze\\fileTest\\20260814\\WpfDAQTest3\\WpfDAQTest1\\Models\\AlarmDefinition.cs",
               "RelativeDocumentMoniker": "WpfDAQTest1\\Models\\AlarmDefinition.cs",
@@ -209,7 +226,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 16,
               "Title": "HomeViewModel.cs",
               "DocumentMoniker": "E:\\Blaze\\fileTest\\20260814\\WpfDAQTest3\\WpfDAQTest1\\ViewModels\\HomeViewModel.cs",
               "RelativeDocumentMoniker": "WpfDAQTest1\\ViewModels\\HomeViewModel.cs",
@@ -221,7 +238,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 19,
               "Title": "HomeView.xaml",
               "DocumentMoniker": "E:\\Blaze\\fileTest\\20260814\\WpfDAQTest3\\WpfDAQTest1\\Views\\HomeView.xaml",
               "RelativeDocumentMoniker": "WpfDAQTest1\\Views\\HomeView.xaml",
@@ -232,7 +249,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "TrendViewModel.cs",
               "DocumentMoniker": "E:\\Blaze\\fileTest\\20260814\\WpfDAQTest3\\WpfDAQTest1\\ViewModels\\TrendViewModel.cs",
               "RelativeDocumentMoniker": "WpfDAQTest1\\ViewModels\\TrendViewModel.cs",
@@ -244,7 +261,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 11,
               "Title": "MainWindow.xaml",
               "DocumentMoniker": "E:\\Blaze\\fileTest\\20260814\\WpfDAQTest3\\WpfDAQTest1\\MainWindow.xaml",
               "RelativeDocumentMoniker": "WpfDAQTest1\\MainWindow.xaml",
@@ -255,7 +272,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 14,
               "Title": "MainWindow.xaml.cs",
               "DocumentMoniker": "E:\\Blaze\\fileTest\\20260814\\WpfDAQTest3\\WpfDAQTest1\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "WpfDAQTest1\\MainWindow.xaml.cs",
@@ -267,20 +284,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "MainWindowViewModel.cs",
               "DocumentMoniker": "E:\\Blaze\\fileTest\\20260814\\WpfDAQTest3\\WpfDAQTest1\\ViewModels\\MainWindowViewModel.cs",
               "RelativeDocumentMoniker": "WpfDAQTest1\\ViewModels\\MainWindowViewModel.cs",
               "ToolTip": "E:\\Blaze\\fileTest\\20260814\\WpfDAQTest3\\WpfDAQTest1\\ViewModels\\MainWindowViewModel.cs",
               "RelativeToolTip": "WpfDAQTest1\\ViewModels\\MainWindowViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHIAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAwwDcAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-10-12T06:18:17.928Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 13,
               "Title": "App.xaml.cs",
               "DocumentMoniker": "E:\\Blaze\\fileTest\\20260814\\WpfDAQTest3\\WpfDAQTest1\\App.xaml.cs",
               "RelativeDocumentMoniker": "WpfDAQTest1\\App.xaml.cs",
@@ -292,7 +309,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 15,
               "Title": "SystemSettingsViewModel.cs",
               "DocumentMoniker": "E:\\Blaze\\fileTest\\20260814\\WpfDAQTest3\\WpfDAQTest1\\ViewModels\\SystemSettingsViewModel.cs",
               "RelativeDocumentMoniker": "WpfDAQTest1\\ViewModels\\SystemSettingsViewModel.cs",
@@ -304,7 +321,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 17,
               "Title": "SystemSettingsView.xaml",
               "DocumentMoniker": "E:\\Blaze\\fileTest\\20260814\\WpfDAQTest3\\WpfDAQTest1\\Views\\SystemSettingsView.xaml",
               "RelativeDocumentMoniker": "WpfDAQTest1\\Views\\SystemSettingsView.xaml",
