@@ -35,7 +35,6 @@ namespace WpfDAQTest1.ViewModels
 
             NavigateCommand = new DelegateCommand<string>(NavigateFun);
 
-
             CloseNotificationCommand = new DelegateCommand<NotificationMessage>(msg =>
             {
                 if (msg != null && Notifications.Contains(msg))
@@ -72,7 +71,6 @@ namespace WpfDAQTest1.ViewModels
 
             //// 加载当前活跃报警数
             //ActiveAlarmCount = _alarmManager.GetActiveAlarms().Count;
-            Person.DeletOldLogs();
         }
         private void NavigateFun(string page)
         {

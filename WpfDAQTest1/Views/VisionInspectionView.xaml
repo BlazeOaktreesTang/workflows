@@ -7,61 +7,6 @@
              mc:Ignorable="d" 
              d:DesignHeight="450" d:DesignWidth="800">
     <Grid>
-        <Grid.ColumnDefinitions>
-            <ColumnDefinition Width="*"></ColumnDefinition>
-            <ColumnDefinition Width="auto"></ColumnDefinition>
-            <ColumnDefinition Width="auto"></ColumnDefinition>
-            <ColumnDefinition Width="5"></ColumnDefinition>
-        </Grid.ColumnDefinitions>
-        <Grid.RowDefinitions>
-            <RowDefinition Height="auto"/>
-            <RowDefinition Height="auto"/>
-            <RowDefinition Height="auto"/>
-            <RowDefinition Height="auto"/>
-            <RowDefinition Height="auto"/>
-            <RowDefinition Height="auto"/>
-            <RowDefinition Height="auto"/>
-            <RowDefinition Height="auto"/>
-            <RowDefinition Height="auto"/>
-            <RowDefinition Height="auto"/>
-            <RowDefinition Height="auto"/>
-            <RowDefinition Height="auto"/>
-            <RowDefinition Height="auto"/>
-            <RowDefinition Height="auto"/>
-            <RowDefinition Height="auto"/>
-            <RowDefinition Height="auto"/>
-            <RowDefinition Height="auto"/>
-            <RowDefinition Height="auto"/>
-            <RowDefinition Height="auto"/>
-            <RowDefinition Height="auto"/>
-            <RowDefinition Height="auto"/>
-            <RowDefinition Height="auto"/>
-            <RowDefinition Height="auto"/>
-            <RowDefinition Height="auto"/>
-        </Grid.RowDefinitions>
-        <TextBlock Text="VisionInspectionView" Grid.Column="1" Grid.ColumnSpan="2"/>
-        <Label Content="曝光度" Grid.Row="2"  Grid.Column="1" MinWidth="80"/>
-        <TextBox Text="{Binding iExposure,UpdateSourceTrigger=LostFocus}" Grid.Row="2" MinWidth="80" Grid.Column="2"/>
-        <Label Content="单个偏移" Grid.Row="3"  Grid.Column="1"/>
-        <TextBox Text="{Binding sSinglelOffset,UpdateSourceTrigger=PropertyChanged}" Grid.Row="3"  Grid.Column="2"/>
-        <Label Content="图像阈值" Grid.Row="5"  Grid.Column="1"/>
-        <TextBox Text="{Binding sThreshMin,UpdateSourceTrigger=PropertyChanged}" Grid.Row="5"  Grid.Column="2"/>
-        <Label Content="对比度" Grid.Row="6"  Grid.Column="1"/>
-        <TextBox Text="{Binding sContrast,UpdateSourceTrigger=LostFocus}" Grid.Row="6"  Grid.Column="2"/>
-        <Label Content="饱和度" Grid.Row="8"  Grid.Column="1"/>
-        <TextBox Text="{Binding sSaturation,UpdateSourceTrigger=PropertyChanged}" Grid.Row="8"  Grid.Column="2"/>
-        <Label Content="伽玛" Grid.Row="9"  Grid.Column="1"/>
-        <TextBox Text="{Binding sGamma,UpdateSourceTrigger=LostFocus}" Grid.Row="9"  Grid.Column="2"/>
-        <Label Content="清晰度" Grid.Row="12"  Grid.Column="1"/>
-        <TextBox Text="{Binding sSharpness,UpdateSourceTrigger=PropertyChanged}" Grid.Row="12"  Grid.Column="2"/>
-        <Label Content="亮度" Grid.Row="13"  Grid.Column="1"/>
-        <TextBox Text="{Binding sBrightNess,UpdateSourceTrigger=LostFocus}" Grid.Row="13"  Grid.Column="2"/>
-        <Label Content="曝光极值" Grid.Row="15"  Grid.Column="1"/>
-        <TextBox Text="{Binding iExpressLimitMax,UpdateSourceTrigger=PropertyChanged}" Grid.Row="15"  Grid.Column="2"/>
-        <Label Content="图像阈值" Grid.Row="16"  Grid.Column="1"/>
-        <TextBox Text="{Binding sThreshMin,UpdateSourceTrigger=PropertyChanged}" Grid.Row="16"  Grid.Column="2"/>
-
-        <Button Content="设置1" Grid.Column="1" Grid.Row="20" Height="25" Width="60" Command="{Binding Camera1SetCommand}" ></Button>
-        
+        <TextBlock Text="VisionInspectionView"/>
     </Grid>
 </UserControl>
